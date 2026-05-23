@@ -1,0 +1,24 @@
+# Saitpoint Microsoft Solutions
+
+Saitpoint Microsoft Solutions helps UK small businesses improve Microsoft 365.
+
+## Services
+
+- SharePoint migration from shared drives, Dropbox, Google Drive, OneDrive and old folder structures
+- SharePoint and Teams structure cleanup
+- Microsoft 365 permissions review and access recommendations
+- Power Automate workflow automation for approvals, reminders and document reviews
+- Power Apps for replacing Excel trackers and paper forms
+
+## Offer
+
+Free Microsoft 365 review for UK small businesses. The review covers file storage, SharePoint and Teams structure, permissions, manual admin, automation opportunities and a practical next-step plan.
+
+## Ideal customers
+
+Document-heavy UK small businesses, including accountants, care providers, estate agents, recruitment agencies, training providers, charities, construction firms, small legal practices and property management companies.
+
+## Contact
+
+Email: hello@saitpoint.com
+Website: https://www.saitpoint.com/
