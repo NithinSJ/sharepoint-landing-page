@@ -1,22 +1,27 @@
-# Saitpoint Microsoft Solutions
+# SaitPoint Microsoft Solutions
 
-Saitpoint Microsoft Solutions helps UK small businesses improve Microsoft 365.
+SaitPoint Microsoft Solutions provides UK-based Microsoft 365, SharePoint and Power Platform delivery support for Microsoft Partners, managed IT providers, consultancies, public-sector suppliers and growing organisations.
 
 ## Services
 
-- SharePoint migration from shared drives, Dropbox, Google Drive, OneDrive and old folder structures
-- SharePoint and Teams structure cleanup
-- Microsoft 365 permissions review and access recommendations
-- Power Automate workflow automation for approvals, reminders and document reviews
-- Power Apps for replacing Excel trackers and paper forms
+- SharePoint migration and document management implementation
+- Teams and SharePoint setup, site structure and permissions support
+- Legacy file and folder migration to SharePoint
+- Google Drive and Dropbox to SharePoint migration
+- Power Apps business application builds
+- Power Automate workflow implementation
+- Excel-to-Power-App process digitisation
+- CRM and case-management applications using Power Platform
+- Dataverse tables, forms and views
+- UAT testing, documentation, user training, admin handover and post-go-live support
 
-## Offer
+## Positioning
 
-Free Microsoft 365 review for UK small businesses. The review covers file storage, SharePoint and Teams structure, permissions, manual admin, automation opportunities and a practical next-step plan.
+Senior Microsoft delivery support for organisations that need reliable project capacity. The delivery team includes senior consultants with 20+ years' experience.
 
-## Ideal customers
+## Ideal partners
 
-Document-heavy UK small businesses, including accountants, care providers, estate agents, recruitment agencies, training providers, charities, construction firms, small legal practices and property management companies.
+Microsoft Partners, managed IT service providers, SharePoint consultancies, Power Platform consultancies, digital transformation agencies, public-sector suppliers and SMEs needing senior Microsoft 365 delivery support.
 
 ## Contact
 
